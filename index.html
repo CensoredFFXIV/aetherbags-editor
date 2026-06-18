@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="black">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AetherBags Category Editor</title>
+        <link href="./index.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.2/Sortable.min.js"></script>
+    </head>
+    <body>
+        <header>
+            <div class="box-container">
+                <div class="box-wrapper">
+                    <div class="box-title">
+                        <h3>Import</h3>
+                        <button id="btn-import" class="btn btn-primary rounded-2xl">Import</button>
+                    </div>
+                    <textarea id="import-field" placeholder="Paste Base64-encoded gzip string…" spellcheck="false"></textarea>
+                </div>
+                <div class="box-wrapper">
+                    <div class="box-title">
+                        <button id="btn-export" class="btn btn-primary rounded-2xl">Export</button>
+                        <h3>Export</h3>
+                    </div>
+                    <textarea id="export-field" placeholder="Exported Base64 will appear here…" readonly spellcheck="false"></textarea>
+                </div>
+            </div>
+        </header>
+        <main class="flex flex-col gap-4">
+            <div class="divider">Categories</div>
+            <div class="card-grid">
+            </div>
+        </main>
+
+        <script src="./index.js"></script>
+    </body>
+</html>
